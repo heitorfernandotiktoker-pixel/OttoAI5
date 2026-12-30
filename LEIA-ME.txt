@@ -1,0 +1,32 @@
+OTTO AI — versão 0.1
+=====================
+
+O que esta versão faz:
+- Interface cyberpunk adaptada ao iPhone.
+- Conversa demonstrativa com respostas simples no próprio navegador.
+- Histórico salvo localmente no navegador.
+- Arquivos PWA para instalação pela Tela de Início e cache da interface.
+
+IMPORTANTE:
+Esta versão AINDA NÃO contém um modelo de linguagem/IA completo. As respostas são regras locais de demonstração.
+A memória usa localStorage do navegador e pode ser apagada ao limpar os dados do site.
+O cache offline só é ativado depois de hospedar o site em HTTPS e abri-lo pelo Safari.
+
+Como publicar sem pagar:
+1. Crie uma conta gratuita no GitHub.
+2. Crie um repositório público chamado otto-ai.
+3. Envie todos os arquivos desta pasta para a raiz do repositório.
+4. Nas configurações do repositório, abra Pages.
+5. Escolha Deploy from a branch, branch main e pasta / (root), e salve.
+6. Aguarde o GitHub mostrar o endereço HTTPS do site.
+
+Como instalar no iPhone:
+1. Abra o endereço HTTPS no Safari (não dentro de outro navegador).
+2. Toque em Compartilhar.
+3. Escolha Adicionar à Tela de Início.
+4. Toque em Adicionar.
+
+Próximas etapas:
+- Testar a instalação e o armazenamento no iPhone.
+- Depois avaliar um modelo pequeno de IA local compatível com Safari/iOS.
+- Não coloque chaves secretas ou senhas em arquivos públicos.
