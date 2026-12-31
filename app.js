@@ -22,6 +22,19 @@ function addMessage(role, text, save=true){
   name.textContent = role === "otto" ? "Otto" : "Você";
   const paragraph = document.createElement("p");
   paragraph.textContent = text;
+  if (role === "otto" && "speechSynthesis" in window) {
+
+  const fala = new SpeechSynthesisUtterance(text);
+
+  fala.lang = "pt-BR";
+
+  fala.rate = 1.08;
+
+  fala.pitch = 1.15;
+
+  speechSynthesis.speak(fala);
+
+}
   bubble.append(name, paragraph);
   article.append(avatar, bubble);
   messagesEl.append(article);
